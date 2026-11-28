@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/MohitNetrakar96/justCode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/MohitNetrakar96/justCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/MohitNetrakar96/justCode/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/MohitNetrakar96/justCode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/MohitNetrakar96/justCode/tree/master/0202-happy-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MohitNetrakar96/justCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/MohitNetrakar96/justCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/MohitNetrakar96/justCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/MohitNetrakar96/justCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/MohitNetrakar96/justCode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/MohitNetrakar96/justCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/MohitNetrakar96/justCode/tree/master/0209-minimum-size-subarray-sum) |
@@ -280,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/MohitNetrakar96/justCode/tree/master/3360-stone-removal-game) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/MohitNetrakar96/justCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
