@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/MohitNetrakar96/justCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MohitNetrakar96/justCode/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/MohitNetrakar96/justCode/tree/master/0424-longest-repeating-character-replacement) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MohitNetrakar96/justCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MohitNetrakar96/justCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MohitNetrakar96/justCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/MohitNetrakar96/justCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/MohitNetrakar96/justCode/tree/master/0455-assign-cookies) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MohitNetrakar96/justCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Hash Table
 |  |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MohitNetrakar96/justCode/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/MohitNetrakar96/justCode/tree/master/0042-trapping-rain-water) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3665-twisted-mirror-path-count](https://github.com/MohitNetrakar96/justCode/tree/master/3665-twisted-mirror-path-count) |
 ## Divide and Conquer
 |  |
