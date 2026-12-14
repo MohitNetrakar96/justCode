@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/MohitNetrakar96/justCode/tree/master/1046-last-stone-weight) |
 | [1833-maximum-ice-cream-bars](https://github.com/MohitNetrakar96/justCode/tree/master/1833-maximum-ice-cream-bars) |
+| [2126-destroying-asteroids](https://github.com/MohitNetrakar96/justCode/tree/master/2126-destroying-asteroids) |
 | [2295-replace-elements-in-an-array](https://github.com/MohitNetrakar96/justCode/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/MohitNetrakar96/justCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MohitNetrakar96/justCode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/MohitNetrakar96/justCode/tree/master/0455-assign-cookies) |
 | [1833-maximum-ice-cream-bars](https://github.com/MohitNetrakar96/justCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2126-destroying-asteroids](https://github.com/MohitNetrakar96/justCode/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MohitNetrakar96/justCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Hash Table
 |  |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/MohitNetrakar96/justCode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
 | [1833-maximum-ice-cream-bars](https://github.com/MohitNetrakar96/justCode/tree/master/1833-maximum-ice-cream-bars) |
+| [2126-destroying-asteroids](https://github.com/MohitNetrakar96/justCode/tree/master/2126-destroying-asteroids) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MohitNetrakar96/justCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Quicksort
 |  |
