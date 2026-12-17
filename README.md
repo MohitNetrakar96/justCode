@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MohitNetrakar96/justCode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/MohitNetrakar96/justCode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/MohitNetrakar96/justCode/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/MohitNetrakar96/justCode/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/MohitNetrakar96/justCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/MohitNetrakar96/justCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MohitNetrakar96/justCode/tree/master/0142-linked-list-cycle-ii) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/MohitNetrakar96/justCode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/MohitNetrakar96/justCode/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/MohitNetrakar96/justCode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/MohitNetrakar96/justCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MohitNetrakar96/justCode/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/MohitNetrakar96/justCode/tree/master/0146-lru-cache) |
