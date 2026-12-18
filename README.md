@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/MohitNetrakar96/justCode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/MohitNetrakar96/justCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/MohitNetrakar96/justCode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/MohitNetrakar96/justCode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/MohitNetrakar96/justCode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/MohitNetrakar96/justCode/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MohitNetrakar96/justCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/MohitNetrakar96/justCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MohitNetrakar96/justCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MohitNetrakar96/justCode/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/MohitNetrakar96/justCode/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/MohitNetrakar96/justCode/tree/master/0424-longest-repeating-character-replacement) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MohitNetrakar96/justCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/MohitNetrakar96/justCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/MohitNetrakar96/justCode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/MohitNetrakar96/justCode/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/MohitNetrakar96/justCode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/MohitNetrakar96/justCode/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/MohitNetrakar96/justCode/tree/master/0509-fibonacci-number) |
 | [0790-domino-and-tromino-tiling](https://github.com/MohitNetrakar96/justCode/tree/master/0790-domino-and-tromino-tiling) |
