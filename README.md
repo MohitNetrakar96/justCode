@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/MohitNetrakar96/justCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/MohitNetrakar96/justCode/tree/master/1046-last-stone-weight) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/MohitNetrakar96/justCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1833-maximum-ice-cream-bars](https://github.com/MohitNetrakar96/justCode/tree/master/1833-maximum-ice-cream-bars) |
 | [2126-destroying-asteroids](https://github.com/MohitNetrakar96/justCode/tree/master/2126-destroying-asteroids) |
 | [2295-replace-elements-in-an-array](https://github.com/MohitNetrakar96/justCode/tree/master/2295-replace-elements-in-an-array) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/MohitNetrakar96/justCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/MohitNetrakar96/justCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/MohitNetrakar96/justCode/tree/master/0790-domino-and-tromino-tiling) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/MohitNetrakar96/justCode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MohitNetrakar96/justCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3665-twisted-mirror-path-count](https://github.com/MohitNetrakar96/justCode/tree/master/3665-twisted-mirror-path-count) |
 ## Divide and Conquer
