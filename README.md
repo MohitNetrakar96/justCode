@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/MohitNetrakar96/justCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MohitNetrakar96/justCode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/MohitNetrakar96/justCode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/MohitNetrakar96/justCode/tree/master/0231-power-of-two) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MohitNetrakar96/justCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/MohitNetrakar96/justCode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MohitNetrakar96/justCode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/MohitNetrakar96/justCode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/MohitNetrakar96/justCode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/MohitNetrakar96/justCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/MohitNetrakar96/justCode/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/MohitNetrakar96/justCode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/MohitNetrakar96/justCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MohitNetrakar96/justCode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/MohitNetrakar96/justCode/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/MohitNetrakar96/justCode/tree/master/0338-counting-bits) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/MohitNetrakar96/justCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Stack
