@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MohitNetrakar96/justCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MohitNetrakar96/justCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MohitNetrakar96/justCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/MohitNetrakar96/justCode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/MohitNetrakar96/justCode/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/MohitNetrakar96/justCode/tree/master/0973-k-closest-points-to-origin) |
 | [3360-stone-removal-game](https://github.com/MohitNetrakar96/justCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/MohitNetrakar96/justCode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -347,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/MohitNetrakar96/justCode/tree/master/0043-multiply-strings) |
 | [2295-replace-elements-in-an-array](https://github.com/MohitNetrakar96/justCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/MohitNetrakar96/justCode/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/MohitNetrakar96/justCode/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
