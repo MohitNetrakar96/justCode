@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/MohitNetrakar96/justCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MohitNetrakar96/justCode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/MohitNetrakar96/justCode/tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/MohitNetrakar96/justCode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/MohitNetrakar96/justCode/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/MohitNetrakar96/justCode/tree/master/0125-valid-palindrome) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/MohitNetrakar96/justCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/MohitNetrakar96/justCode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/MohitNetrakar96/justCode/tree/master/0020-valid-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/MohitNetrakar96/justCode/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/MohitNetrakar96/justCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/MohitNetrakar96/justCode/tree/master/0058-length-of-last-word) |
@@ -384,4 +386,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/MohitNetrakar96/justCode/tree/master/0062-unique-paths) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MohitNetrakar96/justCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
