@@ -417,4 +417,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/MohitNetrakar96/justCode/tree/master/0239-sliding-window-maximum) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MohitNetrakar96/justCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
